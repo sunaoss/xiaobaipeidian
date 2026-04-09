@@ -1,0 +1,75 @@
+[versions]
+# Kotlin
+kotlin = "2.0.0"
+
+# Android
+compileSdk = "34"
+minSdk = "26"
+targetSdk = "34"
+
+# Jetpack Compose
+compose = "1.6.0"
+composeCompiler = "2.0.0"
+
+# Room
+room = "2.6.1"
+
+# Hilt
+hilt = "2.51.1"
+
+# Coroutines
+coroutines = "1.7.3"
+
+# AndroidX
+appcompat = "1.7.0"
+material = "1.12.0"
+activityCompose = "1.9.1"
+
+# Test
+testJunit = "4.13.2"
+androidTestJunit = "1.1.5"
+androidTestEspresso = "3.5.1"
+androidTestCompose = "1.6.0"
+
+[libraries]
+# Kotlin
+kotlin-stdlib = { module = "org.jetbrains.kotlin:kotlin-stdlib", version.ref = "kotlin" }
+
+# Android
+androidx-appcompat = { module = "androidx.appcompat:appcompat", version.ref = "appcompat" }
+androidx-material = { module = "com.google.android.material:material", version.ref = "material" }
+androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activityCompose" }
+
+# Jetpack Compose
+compose-ui = { module = "androidx.compose.ui:ui", version.ref = "compose" }
+compose-material3 = { module = "androidx.compose.material3:material3", version.ref = "compose" }
+compose-ui-tooling = { module = "androidx.compose.ui:ui-tooling", version.ref = "compose" }
+compose-ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview", version.ref = "compose" }
+compose-foundation = { module = "androidx.compose.foundation:foundation", version.ref = "compose" }
+compose-runtime = { module = "androidx.compose.runtime:runtime", version.ref = "compose" }
+
+# Room
+room-runtime = { module = "androidx.room:room-runtime", version.ref = "room" }
+room-compiler = { module = "androidx.room:room-compiler", version.ref = "room" }
+room-ktx = { module = "androidx.room:room-ktx", version.ref = "room" }
+
+# Hilt
+hilt-android = { module = "com.google.dagger:hilt-android", version.ref = "hilt" }
+hilt-compiler = { module = "com.google.dagger:hilt-compiler", version.ref = "hilt" }
+hilt-navigation-compose = { module = "androidx.hilt:hilt-navigation-compose", version.ref = "hilt" }
+
+# Coroutines
+coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
+coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines" }
+
+# Test
+test-junit = { module = "junit:junit", version.ref = "testJunit" }
+androidTest-junit = { module = "androidx.test.ext:junit", version.ref = "androidTestJunit" }
+androidTest-espresso = { module = "androidx.test.espresso:espresso-core", version.ref = "androidTestEspresso" }
+androidTest-compose = { module = "androidx.compose.ui:ui-test-junit4", version.ref = "androidTestCompose" }
+
+[plugins]
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-kapt = { id = "org.jetbrains.kotlin.kapt", version.ref = "kotlin" }
+android-application = { id = "com.android.application", version = "8.3.0" }
+hilt-android-gradle-plugin = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
